@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/pravin/cache_simulator/src/cache_simulator'
+relocations:     []
+...

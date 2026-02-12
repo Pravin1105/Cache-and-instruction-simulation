@@ -1,0 +1,5 @@
+===== Cache Comparison =====
+
+Direct Mapped Hit Rate: 33.055%
+4-Way Set Associative Hit Rate: 34.229%
+Fully Associative Hit Rate: 34.2445%

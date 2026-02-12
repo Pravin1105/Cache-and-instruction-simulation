@@ -1,0 +1,7 @@
+===== Cache Simulation Results =====
+Total Accesses: 199948
+Hits: 20
+Compulsory Misses: 99980
+Capacity Misses: 99948
+Conflict Misses: 0
+Hit Rate: 0.0100026%
